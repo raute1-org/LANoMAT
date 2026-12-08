@@ -111,7 +111,7 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with: { php-version: '8.4', extensions: 'pgsql, redis, sodium', coverage: none }
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with: { node-version: 22, cache: npm }
 
       - name: Cache composer dependencies
@@ -148,7 +148,7 @@ jobs:
         with: { php-version: '8.4', extensions: 'pgsql, redis, sodium', coverage: none }
 
       # '22' resolves to the newest 22.x LTS patch; `cache: npm` caches ~/.npm.
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with: { node-version: 22, cache: npm }
 
       - name: Cache composer dependencies
